@@ -1,5 +1,8 @@
 ### Useful issues
 
+raspberry-pi setup:
+* https://github.com/random-archer/mkinitcpio-systemd-tool/issues/16
+
 failed to switch root:
 * https://github.com/random-archer/mkinitcpio-systemd-tool/issues/10
 
