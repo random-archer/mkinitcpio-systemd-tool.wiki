@@ -1,5 +1,8 @@
 ### Useful issues
 
+mkinitcpio-hook is broken after move to "community"
+* https://github.com/random-archer/mkinitcpio-systemd-tool/issues/32
+
 raspberry-pi setup:
 * https://github.com/random-archer/mkinitcpio-systemd-tool/issues/16
 
