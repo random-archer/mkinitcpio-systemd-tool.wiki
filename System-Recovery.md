@@ -28,7 +28,7 @@ sda        8:0    0 232.9G  0 disk
 └─sda3     8:3    0 227.5G  0 part  
 ```
 
-* unlock root partition on `archiso` host
+* unlock root partition form `archiso` host
 ```
 cryptsetup luksOpen /dev/sda3 root
 ```
