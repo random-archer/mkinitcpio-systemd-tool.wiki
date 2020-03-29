@@ -28,13 +28,6 @@ sda        8:0    0 232.9G  0 disk
 └─sda3     8:3    0 227.5G  0 part  
 ```
 
-* provide mount points on `archiso` host
-
-```
-mkdir -p /mnt/boot
-mkdir -p /mnt/root
-```
-
 * unlock root partition on `archiso` host
 ```
 cryptsetup luksOpen /dev/sda3 root
@@ -42,6 +35,7 @@ cryptsetup luksOpen /dev/sda3 root
 
 * prepare `boot` and `root` mounts for the container
 ```
+mkdir -p /mnt/boot /mnt/root
 mount /dev/sda1        /mnt/boot
 mount /dev/mapper/root /mnt/root
 ```
