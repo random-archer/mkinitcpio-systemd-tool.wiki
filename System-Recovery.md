@@ -16,7 +16,7 @@ inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd
 
 #### recovery steps
 
-* boot `archiso` usb disk as host
+* boot into `archiso` usb disk as host
 
 * review soon-to-be-container disk layout
 ```
