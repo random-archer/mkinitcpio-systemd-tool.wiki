@@ -1,18 +1,18 @@
 #### approach
 
 unlock root disk and bring up system
-inside [`systemd-nspawn` container](https://www.freedesktop.org/software/systemd/man/systemd-nspawn.html)
+inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd-nspawn)
 
 #### assumptions
 
-* system has luks root, i.e.:
+* system has [luks root](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system), i.e.:
 ```
    /dev/sda1 -> /boot
    /dev/sda2 -> [swap]
-   /dev/sda3 -> luks root
+   /dev/sda3 -> [luks root]
 ```
 
-* system can boot `archiso` usb disk
+* system can boot form [`archiso` usb disk](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
 
 #### recovery steps
 
@@ -23,7 +23,7 @@ inside [`systemd-nspawn` container](https://www.freedesktop.org/software/systemd
 lsblk
 NAME     MAJ:MIN RM   SIZE RO TYPE  MOUNTPOINT
 sda        8:0    0 232.9G  0 disk  
-├─sda1     8:1    0   499M  0 part  /boot
+├─sda1     8:1    0   499M  0 part  
 ├─sda2     8:2    0   4.9G  0 part  
 └─sda3     8:3    0 227.5G  0 part  
 ```
@@ -36,11 +36,11 @@ cryptsetup luksOpen /dev/sda3 root
 * prepare `boot` and `root` mounts for the container
 ```
 mkdir -p /mnt/boot /mnt/root
-mount /dev/sda1        /mnt/boot
+mount /dev/sda1 /mnt/boot
 mount /dev/mapper/root /mnt/root
 ```
 
-* launch and enter system-to-recover in the machine container
+* launch and enter system-to-recover inside the [machine container](https://wiki.archlinux.org/index.php/systemd-nspawn)
 ```
 systemd-nspawn --boot --bind=/mnt/boot:/boot --directory=/mnt/root
 ```
