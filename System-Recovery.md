@@ -37,7 +37,7 @@ cryptsetup luksOpen /dev/sda3 root
 
 * prepare `boot` and `root` mounts for the container
 ```
-mkdir -p /mnt/boot /mnt/root
+mkdir -p /mnt/{boot,root}
 mount /dev/sda1 /mnt/boot
 mount /dev/mapper/root /mnt/root
 ```
