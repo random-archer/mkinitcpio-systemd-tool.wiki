@@ -6,11 +6,14 @@ inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd
 #### assumptions
 
 * system has [luks root](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system), i.e.:
+<details>
+
 ```
    /dev/sda1 -> /boot
    /dev/sda2 -> [swap]
    /dev/sda3 -> [luks root]
 ```
+</details>
 
 * system can boot form [`archiso` usb disk](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
 
@@ -22,6 +25,8 @@ inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd
 ```
 lsblk
 ```
+<details>
+
 ```
 NAME     MAJ:MIN RM   SIZE RO TYPE  MOUNTPOINT
 sda        8:0    0 232.9G  0 disk  
@@ -29,6 +34,7 @@ sda        8:0    0 232.9G  0 disk
 ├─sda2     8:2    0   4.9G  0 part  
 └─sda3     8:3    0 227.5G  0 part  
 ```
+</details>
 
 * unlock root partition form `archiso` host
 ```
