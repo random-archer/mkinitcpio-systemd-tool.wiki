@@ -49,4 +49,6 @@ systemd-nspawn --boot --bind=/mnt/boot:/boot --directory=/mnt/root
 
 #### mkinitcpio rebuild steps
 
-[read the manual and try again](https://github.com/random-archer/mkinitcpio-systemd-tool)
+* [read the manual](https://github.com/random-archer/mkinitcpio-systemd-tool/blob/master/README.md)
+* [study the units](https://github.com/random-archer/mkinitcpio-systemd-tool/tree/master/src)
+* and try again
