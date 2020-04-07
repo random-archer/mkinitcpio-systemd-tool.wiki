@@ -1,7 +1,9 @@
 #### approach
 
 unlock root disk and bring up system
-inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd-nspawn)
+inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd-nspawn) <br/>
+
+use only `systemd-nspawn`: non-`systemd` containers, such as `chroot` are not supported
 
 #### assumptions
 
