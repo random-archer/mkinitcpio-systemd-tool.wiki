@@ -1,3 +1,11 @@
+### User cases
+
+Case: Sysroot on Btrfs
+* https://github.com/random-archer/mkinitcpio-systemd-tool/wiki/Case:-Sysroot-on-Btrfs
+
+Case: Sysroot on LVM
+* https://github.com/random-archer/mkinitcpio-systemd-tool/wiki/Case:-Sysroot-on-LVM
+
 ### Useful issues
 
 mkinitcpio-hook is broken after move to "community"
