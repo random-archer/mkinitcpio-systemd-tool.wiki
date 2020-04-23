@@ -19,7 +19,7 @@ kernel-cmdline: root=... ---> fstab-gen ---> /run/systemd/generator/sysroot.moun
 
 **C**. manually, with user-provided [mount unit file](https://www.freedesktop.org/software/systemd/man/systemd.mount.html) with a name `sysroot.mount`
 ```
-/etc/systemd/system/sysroot.mount
+[initramfs]/etc/systemd/system/sysroot.mount
 ```
 
 3. **A-vs-B-vs-C** have different set of available features, (which also keeps changing over time);<br/>
