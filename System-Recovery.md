@@ -1,11 +1,11 @@
-#### approach
+#### Approach
 
-unlock root disk and bring up system
+* unlock root disk and bring up system
 inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd-nspawn) <br/>
 
-use only `systemd-nspawn`: non-`systemd` containers, such as `chroot` are not supported
+* use only `systemd-nspawn`: non-`systemd` containers, such as `chroot` are not supported
 
-#### assumptions
+#### Assumptions
 
 * system has [luks root](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system), i.e.:
 <details>
@@ -19,7 +19,7 @@ use only `systemd-nspawn`: non-`systemd` containers, such as `chroot` are not su
 
 * system can boot form [`archiso` usb disk](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
 
-#### recovery steps
+#### Recovery Steps
 
 * boot into `archiso` usb disk as host
 
@@ -55,7 +55,7 @@ mount /dev/mapper/root /mnt/root
 systemd-nspawn --boot --bind=/mnt/boot:/boot --directory=/mnt/root
 ```
 
-#### mkinitcpio rebuild steps
+#### `mkinitcpio` Rebuild Steps
 
 * [read the manual](https://github.com/random-archer/mkinitcpio-systemd-tool/blob/master/README.md)
 * [study the units](https://github.com/random-archer/mkinitcpio-systemd-tool/tree/master/src)
