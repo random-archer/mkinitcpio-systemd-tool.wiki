@@ -62,7 +62,8 @@ cryptroot      UUID=92887f53-a4f9-45d0-93a2-1c74261c1229    none     luks,discar
 
 #### /etc/mkinitcpio-systemd-tool/config/fstab
 
-Leave `/etc/mkinitcpio-systemd-tool/config/fstab` empty as it conflicts.
+Leave `/etc/mkinitcpio-systemd-tool/config/fstab` empty as it conflicts with kernel command line. <br/>
+See: https://github.com/random-archer/mkinitcpio-systemd-tool/wiki/Root-vs-Fstab
 
 #### /etc/mkinitcpio.conf
 
