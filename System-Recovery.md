@@ -1,4 +1,4 @@
-How to re-build `initramfs` after a `mkinitcpio` configuration error resulted in broken boot?
+How to re-build `initramfs` after a `mkinitcpio` configuration error resulted in a broken boot?
 
 #### Approach
 
