@@ -8,7 +8,8 @@ How to re-build `initramfs` after a `mkinitcpio` configuration error resulted in
 
 #### Assumptions
 
-* system has [luks root](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system), i.e.:
+* system has [luks root](https://wiki.archlinux.org/index.php/Dm-crypt/Encrypting_an_entire_system), 
+for example:
 <details>
 
 ```
