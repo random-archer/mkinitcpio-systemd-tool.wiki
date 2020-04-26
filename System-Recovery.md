@@ -1,7 +1,8 @@
+How to re-build `initramfs` after a `mkinitcpio` configuration error resulted in broken boot?
+
 #### Approach
 
-* unlock root disk and bring up system
-inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd-nspawn) <br/>
+* unlock crypto root disk and bring system up inside [`systemd-nspawn` container](https://wiki.archlinux.org/index.php/systemd-nspawn), then re-build
 
 * use only `systemd-nspawn`: non-`systemd` containers, such as `chroot` are not supported
 
