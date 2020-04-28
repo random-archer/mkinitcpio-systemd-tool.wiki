@@ -1,24 +1,19 @@
 ### User cases
 
-Case: Sysroot on Btrfs
-* https://github.com/random-archer/mkinitcpio-systemd-tool/wiki/Case:-Sysroot-on-Btrfs
+* [[Case: Plymouth]]
 
-Case: Sysroot on LVM
-* https://github.com/random-archer/mkinitcpio-systemd-tool/wiki/Case:-Sysroot-on-LVM
+* [[Case: Sysroot on Btrfs]]
+
+* [[Case: Sysroot on LVM]]
 
 ### Useful issues
 
-mkinitcpio-hook is broken after move to "community"
-* https://github.com/random-archer/mkinitcpio-systemd-tool/issues/32
+* [issue 32](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/32) mkinitcpio-hook is broken after move to "community"
 
-raspberry-pi setup:
-* https://github.com/random-archer/mkinitcpio-systemd-tool/issues/16
+* [issue 16](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/16) raspberry-pi setup
 
-failed to switch root:
-* https://github.com/random-archer/mkinitcpio-systemd-tool/issues/10
+* [issue 10](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/10) failed to switch root
 
-sample device layout:
-* https://github.com/random-archer/mkinitcpio-systemd-tool/issues/4
+* [issue 4](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/4) sample device layout
 
-crypto device timeout:
-* https://github.com/random-archer/mkinitcpio-systemd-tool/issues/2
+* [issue 2](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/2) crypto device timeout
