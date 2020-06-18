@@ -2,6 +2,8 @@
 
 * [[Case: Plymouth]]
 
+* [[Case: Complete BTRFS Setup (step-by-step)]]
+
 * [[Case: Sysroot on Btrfs]]
 
 * [[Case: Sysroot on LVM]]
