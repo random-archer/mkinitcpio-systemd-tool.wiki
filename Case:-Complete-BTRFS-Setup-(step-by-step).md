@@ -126,7 +126,7 @@ Now we need to create our crypttab files (one for the system, and one for the in
 /etc/crypttab and /etc/mkinitcpio-systemd-tool/config/crypttab
 ```
 echo "crypt UUID=$(blkid -s UUID -o value /dev/sdX2)" > /etc/crypttab
-cat /etc/crypttab > /etc/mkinitcpio-sytemd-tool/config/crypttab
+cat /etc/crypttab > /etc/mkinitcpio-systemd-tool/config/crypttab
 ```
 
 Now our system knows how to open our crypt, and how to mount our partitions. Also, our initramfs (i.e. boot environment) knows how to open our crypt. However, we need to also teach it about the partitions it will find within the crypt.
