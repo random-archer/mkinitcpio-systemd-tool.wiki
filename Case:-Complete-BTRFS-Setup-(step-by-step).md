@@ -201,7 +201,7 @@ editor no
 title Arch Linux
 linux /vmlinuz-linux
 initrd /initramfs-linux.img
-options resume=/dev/lvm/swap
+options root=/dev/lvm/root resume=/dev/lvm/swap
 ```
 
 ---
