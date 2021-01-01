@@ -12,6 +12,8 @@
 
 * [issue 75](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/75) systemd-resolved.service is active after initrd
 
+* [issue 70](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/70) systemd-gpt-auto-generator settings
+
 * [issue 32](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/32) mkinitcpio-hook is broken after move to "community"
 
 * [issue 16](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/16) raspberry-pi setup
