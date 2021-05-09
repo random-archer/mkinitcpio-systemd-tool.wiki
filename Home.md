@@ -8,6 +8,8 @@
 
 * [[Case: Sysroot on LVM]]
 
+* [[Case: Wireless]]
+
 ### Useful issues
 
 * [issue 75](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/75) systemd-resolved.service is active after initrd
