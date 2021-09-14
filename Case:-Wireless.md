@@ -1,4 +1,5 @@
-based on [issue #27](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/27)
+based on [issue #27](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/27)   
+based on [issue #86](https://github.com/random-archer/mkinitcpio-systemd-tool/issues/86)
 
 The below solution enables connecting to a wireless network secured with a password to be usable during boot time. It uses a custom systemd service that connects to the correct network using `wpa_supplicant`. It relies on the existing [initrd-network.service](https://github.com/random-archer/mkinitcpio-systemd-tool/blob/master/src/initrd-network.service) with the specific network interface being configured per [initrd-network.network](https://github.com/random-archer/mkinitcpio-systemd-tool/blob/master/src/initrd-network.network) (by `systemd-networkd`) and followed by a custom service that starts `wpa_supplicant` to connect to the network.
 
